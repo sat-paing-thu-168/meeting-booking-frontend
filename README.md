@@ -1,16 +1,64 @@
-# React + Vite
+# Meeting Room Booking System - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based user interface for the Meeting Room Booking System with role-based access and responsive design using Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Frontend URL**: `https://meeting-room-booking-test.netlify.app`
+- **Test Credentials**:
+  - Admin: admin@gmail.com / 12345
+  - Owner: owner@gmail.com / Owner123!@#
+  - User: user@gmail.com / User123!@#
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **JWT Authentication** - Secure login with token persistence
+- **Role-Based UI** - Different views for Admin/Owner/User
+- **Booking Management** - Create, view, delete bookings
+- **Smart Conflict Display** - Beautiful error messages for conflicts
+- **User Management** - Full CRUD interface for admins
+- **Soft/Hard Delete** - Two-stage deletion with confirmation
+- **Usage Analytics** - Visual summaries for owners
+- **Real-time Updates** - Auto-refresh after actions
+- **Responsive Design** - Works on all devices
+- **Pagination** - Browse large datasets
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology      | Purpose          |
+| --------------- | ---------------- |
+| React 18        | UI library       |
+| React Router v6 | Navigation       |
+| Axios           | HTTP client      |
+| Tailwind CSS    | Styling          |
+| Context API     | State management |
+| Heroicons       | Icons            |
+
+## ⚙️ Installation
+
+### Prerequisites
+
+- Node.js v22+
+- npm or yarn
+- Backend API running
+
+### Step-by-Step Setup
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/sat-paing-thu-168/meeting-booking-frontend.git
+cd frontend
+
+# 2. Install dependencies
+npm install
+
+# 3. Environment setup
+.env
+# Edit .env with your API URL
+
+# 4. Start development server
+npm run dev
+
+# 5. Build for production
+npm run build
+```
