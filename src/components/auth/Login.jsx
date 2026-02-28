@@ -163,21 +163,23 @@ const Login = () => {
 
             <div className="mt-6 grid grid-cols-1 gap-3">
               <button
-                onClick={() => handleDemoLogin("admin@example.com", "admin123")}
+                onClick={() => handleDemoLogin("admin@gmail.com", "12345")}
                 disabled={loading}
                 className="w-full inline-flex justify-center py-2 px-4 border border-gray-300 rounded-md shadow-sm bg-white text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:opacity-50"
               >
                 Login as Admin
               </button>
               <button
-                onClick={() => handleDemoLogin("owner@example.com", "owner123")}
+                onClick={() =>
+                  handleDemoLogin("owner@gmail.com", "Owner123!@#")
+                }
                 disabled={loading}
                 className="w-full inline-flex justify-center py-2 px-4 border border-gray-300 rounded-md shadow-sm bg-white text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:opacity-50"
               >
                 Login as Owner
               </button>
               <button
-                onClick={() => handleDemoLogin("user@example.com", "user123")}
+                onClick={() => handleDemoLogin("user@gmail.com", "User123!@#")}
                 disabled={loading}
                 className="w-full inline-flex justify-center py-2 px-4 border border-gray-300 rounded-md shadow-sm bg-white text-sm font-medium text-gray-700 hover:bg-gray-50 disabled:opacity-50"
               >
